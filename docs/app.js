@@ -35,7 +35,7 @@
  var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
  // headline words
  var h=document.querySelector(".hero h1");
- if(h&&!rm){var k=0;(function split(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t))}else{var s=document.createElement("span");s.className="w";s.style.animationDelay=(.15+k++*.09)+"s";s.textContent=t;f.appendChild(s)}});n.replaceChild(f,c)}else if(c.nodeType===1&&!c.classList.contains("w")){split(c)}})})(h)}
+ if(h&&!rm){var k=0;(function split(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t))}else{var s=document.createElement("span");s.className="w";s.style.animationDelay=(.02+k++*.035)+"s";s.textContent=t;f.appendChild(s)}});n.replaceChild(f,c)}else if(c.nodeType===1&&!c.classList.contains("w")){split(c)}})})(h)}
  // scroll progress + nav shadow
  var pg=document.getElementById("prog"),nv=document.querySelector("nav"),tk=false;
  function onS(){var d=document.documentElement,m=d.scrollHeight-innerHeight;if(pg)pg.style.transform="scaleX("+(m>0?d.scrollTop/m:0)+")";if(nv)nv.classList.toggle("sc",d.scrollTop>10);tk=false}
@@ -76,17 +76,11 @@
  }catch(e){}
  try{
   var hero2=document.querySelector(".hero"),tk2=false;
-  if(hero2&&!rm)addEventListener("scroll",function(){if(tk2)return;tk2=true;requestAnimationFrame(function(){var r=hero2.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/Math.max(1,r.height)));document.documentElement.style.setProperty("--sp",p.toFixed(3));tk2=false})},{passive:true});
+  if(hero2&&!rm)addEventListener("scroll",function(){if(tk2)return;tk2=true;requestAnimationFrame(function(){var r=hero2.getBoundingClientRect();tk2=false;
+   /* only while the hero is on screen, and only on the hero: setting it on <html> restyled the whole page on every frame */
+   if(r.bottom<-40)return;var p=Math.max(0,Math.min(1,-r.top/Math.max(1,r.height)));hero2.style.setProperty("--sp",p.toFixed(3))})},{passive:true});
  }catch(e){}
  try{
-  var cur=document.getElementById("cur"),cd=document.getElementById("curd");
-  if(cur&&cd&&!rm&&matchMedia("(hover:hover)").matches){
-   var mx=0,my=0,cx=0,cy=0,seen=false;
-   addEventListener("pointermove",function(e){mx=e.clientX;my=e.clientY;cd.style.transform="translate("+mx+"px,"+my+"px)";if(!seen){seen=true;cur.classList.add("on");cd.classList.add("on");cx=mx;cy=my}});
-   document.addEventListener("pointerleave",function(){cur.classList.remove("on");cd.classList.remove("on");seen=false});
-   var run=false;function loop(){cx+=(mx-cx)*.18;cy+=(my-cy)*.18;cur.style.transform="translate("+cx+"px,"+cy+"px)";if(Math.abs(mx-cx)+Math.abs(my-cy)>.4)requestAnimationFrame(loop);else run=false}addEventListener("pointermove",function(){if(!run){run=true;requestAnimationFrame(loop)}},{passive:true});
-   document.addEventListener("pointerover",function(e){var t=e.target.closest&&e.target.closest("a,button,summary,.tile,.card");cur.classList.toggle("big",!!t)});
-  }
   if(!rm)[].forEach.call(document.querySelectorAll(".btn:not(.ghost)"),function(b){b.addEventListener("click",function(e){for(var i=0;i<14;i++){var s=document.createElement("i");s.className="spk";var a=Math.random()*6.28,d=40+Math.random()*60;s.style.left=e.clientX+"px";s.style.top=e.clientY+"px";s.style.setProperty("--dx",Math.cos(a)*d+"px");s.style.setProperty("--dy",Math.sin(a)*d+"px");s.style.background=["#ff9a5f","#f26b35","#ff5fa2","#6a5cff","#ffd36b"][i%5];document.body.appendChild(s);(function(n){setTimeout(function(){n.remove()},900)})(s)}})});
  }catch(e){}
 
