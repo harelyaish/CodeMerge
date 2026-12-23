@@ -175,7 +175,7 @@ CodeMerge lives in your menu bar — click its icon to open the dropdown, or rig
 ### Everyday & power tools
 <sub>The small things you reach for all day</sub>
 
-<img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/clipboard.png" width="20" align="absmiddle"> **Clipboard history** — 200 items, searchable, pinned snippets<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/file-shelf.png" width="20" align="absmiddle"> **File shelf** — a drag-and-drop tray<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/timer.png" width="20" align="absmiddle"> **Timers · Quick note · Weather**<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/converter.png" width="20" align="absmiddle"> **Converter** — units, currency, world clocks<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/command-palette.png" width="20" align="absmiddle"> **Command palette & Workflows** — your commands, chained<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/now-playing.png" width="20" align="absmiddle"> **Now Playing** with lyrics<br>💬 **Reply to Messages and Mail** from the notch 🆕<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/kill-port.png" width="20" align="absmiddle"> **Kill port · Speed test · Package tracking · Find a file · To Markdown**
+<img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/clipboard.png" width="20" align="absmiddle"> **Clipboard history** — 200 items as cards with a preview, searchable, pinned snippets<br>✅ **Tasks** — lists, priorities, repeats and a desktop widget<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/file-shelf.png" width="20" align="absmiddle"> **File shelf** — a drag-and-drop tray<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/timer.png" width="20" align="absmiddle"> **Timers · Quick note · Weather**<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/converter.png" width="20" align="absmiddle"> **Converter** — units, currency, world clocks<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/command-palette.png" width="20" align="absmiddle"> **Command palette & Workflows** — your commands, chained<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/now-playing.png" width="20" align="absmiddle"> **Now Playing** with lyrics<br>💬 **Reply to Messages and Mail** from the notch 🆕<br><img src="https://raw.githubusercontent.com/harelyaish/CodeMerge/main/docs/assets/icons/kill-port.png" width="20" align="absmiddle"> **Kill port · Speed test · Package tracking · Find a file · To Markdown**
 
 </td>
 </tr>
@@ -208,7 +208,16 @@ On a Mac with a notch, CodeMerge turns it into a small live panel. Hover it to o
 
 ### New in 1.3
 
-In the latest download (1.3.4):
+In the latest download (1.3.5):
+
+- **Tasks, properly** — a Tasks tab in the panel with lists, priority flags, repeats, stars and finished tasks. A task opens in its own window, with day headings, time slots, map buttons and right-to-left text. Import from Apple Notes or a Google Tasks file.
+- **A new clipboard** — filters down the side, each clip as a card, and the picked one in full beside the list.
+- **Tabs you choose** — the **+** at the top of the panel adds Stocks or Notes, or takes a tab away. The panel was called the Clip panel before.
+- **Widgets and the Day page** — tick tasks off from a desktop widget, one look across all widgets, a clearer Day page in the side notch and a morning card.
+- **Video downloader, redesigned** — the link on top, a preview beside its title, quality choices and progress you can read.
+- **Fixes** — a pinned panel stays on top, the notch dock no longer hides behind the camera, Cool down says what it did, and cut-off text is fixed. The side-notch mascot is gone.
+
+From 1.3.4:
 
 - **The pill, redesigned** — one calm place for your notes, Read later, voice notes, Pocket, Obsidian, AI documents and every file on this Mac. Search everything with Spotlight, quick capture with ⌃⌥N, and a new **Paper** look next to Glass.
 - **Claude, Codex, Copilot and Cursor side by side** — the Code tab shows each tool's limits with reset times, spend, sessions, pull requests, repos and setup. Answer Claude Code's permission questions straight from the notch.
@@ -312,6 +321,15 @@ rm -f ~/Library/Preferences/com.harelyaish.ClaudeUsageNotch.plist
 (Installed via Homebrew? `brew uninstall --cask codemerge` does both steps for you.)
 
 ## Changelog
+
+### 1.3.5
+
+- **Tasks, properly** — a Tasks tab in the panel with lists, priority flags, repeats, stars and finished tasks. A task opens in its own window, with day headings, time slots, map buttons and right-to-left text. Import from Apple Notes or a Google Tasks file.
+- **A new clipboard** — filters down the side, each clip as a card, and the picked one in full beside the list.
+- **Tabs you choose** — the **+** at the top of the panel adds Stocks or Notes, or takes a tab away. The panel was called the Clip panel before.
+- **Widgets and the Day page** — tick tasks off from a desktop widget, one look across all widgets, a clearer Day page in the side notch and a morning card.
+- **Video downloader, redesigned** — the link on top, a preview beside its title, quality choices and progress you can read.
+- **Fixes** — a pinned panel stays on top, the notch dock no longer hides behind the camera, Cool down says what it did, and cut-off text is fixed. The side-notch mascot is gone.
 
 ### 1.3.4
 

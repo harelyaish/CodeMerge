@@ -1,6 +1,6 @@
 cask "codemerge" do
-  version "1.3.4"
-  sha256 "b1bb5c35cf4ac9aa3c4b7ae0dc60158ad8a5ec22f3a0fb90e36e4e6f6569007a"
+  version "1.3.5"
+  sha256 "a2e15b6ae7545f2d83a6af4aea6ef195caac8a37bbbe9ffa1a12ca2d7da3ba43"
 
   url "https://github.com/harelyaish/CodeMerge/releases/download/v#{version}/CodeMerge.zip"
   name "CodeMerge"
